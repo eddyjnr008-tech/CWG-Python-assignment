@@ -1,0 +1,20 @@
+# Lists of names
+males = ["John", "Michael", "Edward", "Kwame"]
+females = ["Mary", "Adjoa", "Victoria", "Ama"]
+
+# Ask the user for gender input
+gender = input("Enter gender (male/female): ").lower()
+
+# Display list based on input
+if gender == "male":
+    print("\nList of Males:")
+    for name in males:
+        print("-", name)
+
+elif gender == "female":
+    print("\nList of Females:")
+    for name in females:
+        print("-", name)
+
+else:
+    print("Invalid input. Please type 'male' or 'female'.")
